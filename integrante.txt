@@ -1,1 +1,2 @@
-<h1> somos compañeras de trabajod de Programacion de software  y hoy hemos aprendido a como crear repositorios en github y clonarlos</h1>
+<h1> somos compañeras de trabajo de Programacion de software  y hoy hemos aprendido a como crear repositorios en github y clonarlos. Alison</h1>
+<h1> Alison de la cruz</h1>                                                         
